@@ -1,3 +1,5 @@
+[[Glossary]]
+
 Design documents
 
 Software documentation
