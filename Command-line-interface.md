@@ -137,5 +137,7 @@ If you make a mistake typing a command, sometimes the CLI will crash. This will 
 The CLI may issue this warning. You can safely ignore it.
 
 ````
-/usr/lib/python2.7/dist-packages/sqlalchemy/types.py:307: SAWarning: Dialect sqlite+pysqlite does *not* support Decimal objects natively, and SQLAlchemy must convert from floating point - rounding errors and other issues may occur. Please consider storing Decimal numbers as strings or integers on this platform for lossless storage.
+/usr/lib/python2.7/dist-packages/sqlalchemy/types.py:307: SAWarning: Dialect sqlite+pysqlite does *not*
+support Decimal objects natively, and SQLAlchemy must convert from floating point - rounding errors and other
+issues may occur. Please consider storing Decimal numbers as strings or integers on this platform for lossless storage.
 ````
