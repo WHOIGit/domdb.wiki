@@ -50,6 +50,8 @@ Attempting to add an experiment more than once will result in an error.
 
 Adding an experiment is "persistent", which means that every time you start the CLI, the data that you added in earlier sessions (and did not subsequently remove) will still be accessible and does not need to be re-added.
 
+If you interrupt an add operation (e.g., by hitting Ctrl-C) before it completes, the experiment will only be partially loaded into the database. In that case, enter the CLI again and remove the experiment, as described below, before attempting to re-add it.
+
 ## list
 
 List all experiments in the database. Shows the number of metabolites in each experiment. For example:
