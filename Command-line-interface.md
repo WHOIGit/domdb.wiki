@@ -16,6 +16,12 @@ python db_demo.py
 
 When you start for the first time, the CLI will create a file to hold the database. The filename will end with the extension ".db". You can delete this file if you want to discard your database and start from scratch. Otherwise it will be used to hold the contents of the database so that you can run the CLI again and you won't have to re-load your data each time.
 
+Upon starting, the CLI will give a short message, and then you will be at a prompt that looks like this. This prompt indicates that the CLI is ready for a command.
+
+````
+(Cmd)
+````
+
 # Commands
 
 ## add
