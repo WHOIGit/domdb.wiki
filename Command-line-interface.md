@@ -14,7 +14,7 @@ cd domdb
 python db_demo.py
 ````
 
-When you start for the first time, the CLI will create a file to hold the database. The filename will end with the extension ".db". You can delete this file if you want to discard your database and start from scratch. Otherwise it will be used to hold the contents of the database so that you can run the CLI again and you won't have to re-load your data.
+When you start for the first time, the CLI will create a file to hold the database. The filename will end with the extension ".db". You can delete this file if you want to discard your database and start from scratch. Otherwise it will be used to hold the contents of the database so that you can run the CLI again and you won't have to re-load your data each time.
 
 # Commands
 
@@ -46,6 +46,10 @@ loaded 6047 total metabolites
 12700 metabolites in database
 ````
 
+Attempting to add an experiment more than once will result in an error.
+
+Adding an experiment is "persistent", which means that every time you start the CLI, the data that you added in earlier sessions (and did not subsequently remove) will still be accessible and does not need to be re-added.
+
 ## list
 
 List all experiments in the database. Shows the number of metabolites in each experiment. For example:
@@ -61,17 +65,60 @@ tps4	6047
 
 Remove an experiment from the database
 
-One parameter is required; the short name that you gave the experiment when you added it.
+One parameter is required; the short name that you gave the experiment when you added it. After successfully removing the experiment, the command will list the remaining experiments:
 
+````
+(Cmd) remove tps4
+Removing all tps4 data ...
+deepdom	3577
+ventdom	3076
+````
 
 ## search
 
-Search for all metabolites matching a given m/z and retention time
+Search for all metabolites matching a given m/z and retention time. For example:
+
+````
+
 
 ## all
 
 Search for matches from all metabolites from a given experiment
 
+## random
+
+Retrieve and display basic information about a randomly-selected metabolite. For example:
+
+````
+(Cmd) random
+<Metabolite ventdom 289.2565842478 1378.0136000000>
+````
+
+This command is largely provided for debugging purposes.
+
+## test
+
+Randomly select metabolites until one of them is a match for another metabolite in the database. For example:
+
+````
+(Cmd) test
+Randomly matching metabolites...
+<Metabolite deepdom 257.0994883484 526.2546000000> matched the following:
+* <Metabolite ventdom 257.0995153698 527.1457500000>
+````
+
+This command is largely provided for debugging purposes.
+
 ## exit
 
 Exit the CLI.
+
+# Usage notes
+
+If you make a mistake typing a command, sometimes the CLI will crash. This will not negatively affect your data.
+
+The CLI may issue this warning. You can safely ignore it.
+
+````
+/usr/lib/python2.7/dist-packages/sqlalchemy/types.py:307: SAWarning: Dialect sqlite+pysqlite does *not* support Decimal objects natively, and SQLAlchemy must convert from floating point - rounding errors and other issues may occur. Please consider storing Decimal numbers as strings or integers on this platform for lossless storage.
+````
