@@ -76,14 +76,31 @@ ventdom	3076
 
 ## search
 
-Search for all metabolites matching a given m/z and retention time. For example:
+Search for all metabolites matching a given m/z and retention time. The two parameters are, in order, m/z and retention time. For example:
 
 ````
-
+(Cmd) search 692.40634 635
+<Metabolite deepdom 692.4064410844 635.0794000000>
+<Metabolite ventdom 692.4063493272 635.7540000000>
+````
 
 ## all
 
-Search for matches from all metabolites from a given experiment
+Search for matches from all metabolites from a given experiment. The two parameters are:
+
+1. the short name of the experiment whose metabolites you want to match against the rest of the database, and
+1. the name of a CSV file to write the output to (the file should not exist--it will be created. if it does exist it will be overwritten)
+
+Note that this command may take a very long time to complete (e.g., 15 minutes), especially if there are many experiments in the database.
+
+For example:
+
+````
+(Cmd) all deepdom dd_matches.csv
+Searching for matches from deepdom, please wait ...
+Found 697 matches
+Saving results to dd_matches.csv ...
+````
 
 ## random
 
