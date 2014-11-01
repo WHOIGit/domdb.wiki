@@ -84,12 +84,16 @@ ventdom	3076
 
 ## search
 
-Search for all metabolites matching a given m/z and retention time. The two parameters are, in order, m/z and retention time. For example:
+Search for all metabolites matching a given m/z and retention time. The three parameters are, in order
+
+1. m/z ratio
+1. retention time
+1. output filename (optional)
 
 ````
-(Cmd) search 692.40634 635
-<Metabolite deepdom 692.4064410844 635.0794000000>
-<Metabolite ventdom 692.4063493272 635.7540000000>
+(Cmd) search 974.8119 80 search1.csv
+Found 1 matches
+Saving results to search1.csv ...
 ````
 
 ## all
