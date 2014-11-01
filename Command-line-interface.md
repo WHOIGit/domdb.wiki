@@ -60,13 +60,13 @@ If you interrupt an add operation (e.g., by hitting Ctrl-C) before it completes,
 
 ## list
 
-List all experiments in the database. Shows the number of metabolites in each experiment. For example:
+List all experiments in the database. Shows the number of samples and metabolites in each experiment. For example:
 
 ````
 (Cmd) list
-deepdom	3577
-ventdom	3076
-tps4	6047
+name	samples	metabolites
+tps4	17	6047
+deep	29	3577
 ````
 
 ## remove
