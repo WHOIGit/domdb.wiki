@@ -76,10 +76,10 @@ Remove an experiment from the database
 One parameter is required; the short name that you gave the experiment when you added it. After successfully removing the experiment, the command will list the remaining experiments:
 
 ````
-(Cmd) remove tps4
-Removing all tps4 data ...
-deepdom	3577
-ventdom	3076
+(Cmd) remove deep
+Removing all deep data ...
+name	samples	metabolites
+tps4	17	6047
 ````
 
 ## search
