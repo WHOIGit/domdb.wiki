@@ -64,9 +64,10 @@ List all experiments in the database. Shows the number of samples and metabolite
 
 ````
 (Cmd) list
-name	samples	metabolites
-tps4	17	6047
-deep	29	3577
+name | samples | metabolites
+-----+---------+------------
+vent | 4       | 3076       
+deep | 17      | 3577 
 ````
 
 ## remove
@@ -76,10 +77,11 @@ Remove an experiment from the database
 One parameter is required; the short name that you gave the experiment when you added it. After successfully removing the experiment, the command will list the remaining experiments:
 
 ````
-(Cmd) remove deep
-Removing all deep data ...
-name	samples	metabolites
-tps4	17	6047
+(Cmd) remove vent
+Removing all vent data ...
+name | samples | metabolites
+-----+---------+------------
+deep | 17      | 3577  
 ````
 
 ## search
