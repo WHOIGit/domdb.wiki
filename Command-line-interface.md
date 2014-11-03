@@ -40,7 +40,7 @@ loading experiment tps4 from:
 data file data/Tps4_pos_2014.05.23.csv
 metadata file metadata/Tps4_metadata.csv
 loading tps4 metadata from metadata/Tps4_metadata.csv
-17 total samples loaded
+17 total samples loaded, 0 ignored
 loading tps4 metabolite data from data/Tps4_pos_2014.05.23.csv
 loaded 1000 metabolites so far
 loaded 2000 metabolites so far
