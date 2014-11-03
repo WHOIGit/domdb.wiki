@@ -98,6 +98,35 @@ Found 1 matches
 Saving results to search1.csv ...
 ````
 
+## config
+
+View and change user-configurable parameters. Currently-available parameters are:
+
+1. ppm_diff - match window for m/z ratio in parts per million
+1. rt_diff - match window for retention time in seconds
+
+With no parameters, `config` shows the current values of all parameters:
+
+````
+(Cmd) config
+param    | value
+---------+------
+ppm_diff | 0.5  
+rt_diff  | 30 
+````
+
+With two parameters, `config` allows you to set a parameter to a new value:
+
+````
+(Cmd) config rt_diff 40
+param    | value
+---------+------
+ppm_diff | 0.5  
+rt_diff  | 40.0
+````
+
+Parameters affect the behavior of any relevant, subsequent command. They are not retained in any way when you exit the CLI. Instead, when you first enter the CLI, they take on default values.
+
 ## all
 
 Search for matches from all metabolites from a given experiment. The two parameters are:
