@@ -6,6 +6,8 @@ The command-line interface (CLI) provides an interactive means of loading data a
 
 The CLI requires Python 2.7, which is installed by default in most Linux distributions, such as Ubuntu.
 
+Some supporting software is required. See [[Dependencies]] for details.
+
 Here's how to download and run the command line interface:
 
 ````
