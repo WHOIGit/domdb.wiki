@@ -66,7 +66,6 @@ List all experiments in the database. Shows the number of samples and metabolite
 
 ````
 (Cmd) list
-(Cmd) list
 +------+---------+-------------+
 | name | samples | metabolites |
 +------+---------+-------------+
