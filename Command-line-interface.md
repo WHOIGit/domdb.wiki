@@ -66,10 +66,13 @@ List all experiments in the database. Shows the number of samples and metabolite
 
 ````
 (Cmd) list
-name | samples | metabolites
------+---------+------------
-vent | 4       | 3076       
-deep | 17      | 3577 
+(Cmd) list
++------+---------+-------------+
+| name | samples | metabolites |
++------+---------+-------------+
+| tps4 | 36      | 5484        |
+| tps6 | 28      | 6988        |
++------+---------+-------------+
 ````
 
 ## remove
@@ -79,11 +82,13 @@ Remove an experiment from the database
 One parameter is required; the short name that you gave the experiment when you added it. After successfully removing the experiment, the command will list the remaining experiments:
 
 ````
-(Cmd) remove vent
-Removing all vent data ...
-name | samples | metabolites
------+---------+------------
-deep | 17      | 3577  
+(Cmd) remove tps4
+Removing all tps4 data ...
++------+---------+-------------+
+| name | samples | metabolites |
++------+---------+-------------+
+| tps6 | 28      | 6988        |
++------+---------+-------------+
 ````
 
 ## search
@@ -106,25 +111,33 @@ View and change user-configurable parameters. Currently-available parameters are
 
 1. ppm_diff - match window for m/z ratio in parts per million
 1. rt_diff - match window for retention time in seconds
+1. with_ms2 - whether to limit results to features with ms2 available
 
 With no parameters, `config` shows the current values of all parameters:
 
 ````
 (Cmd) config
-param    | value
----------+------
-ppm_diff | 0.5  
-rt_diff  | 30 
++----------+-------+
+| param    | value |
++----------+-------+
+| with_ms2 | False |
+| ppm_diff | 0.5   |
+| rt_diff  | 30    |
++----------+-------+
 ````
 
 With two parameters, `config` allows you to set a parameter to a new value:
 
 ````
 (Cmd) config rt_diff 40
-param    | value
----------+------
-ppm_diff | 0.5  
-rt_diff  | 40.0
+set rt_diff to 40.0
++----------+-------+
+| param    | value |
++----------+-------+
+| with_ms2 | False |
+| ppm_diff | 0.5   |
+| rt_diff  | 40.0  |
++----------+-------+
 ````
 
 Parameters affect the behavior of any relevant, subsequent command. They are not retained in any way when you exit the CLI. Instead, when you first enter the CLI, they take on default values.
@@ -153,7 +166,7 @@ Retrieve and display basic information about a randomly-selected metabolite. For
 
 ````
 (Cmd) random
-<Metabolite ventdom 289.2565842478 1378.0136000000>
+<Metabolite ventdom 289.2565842478 1378.0136000000 (no MS2)>
 ````
 
 This command is largely provided for debugging purposes.
@@ -165,8 +178,9 @@ Randomly select metabolites until one of them is a match for another metabolite 
 ````
 (Cmd) test
 Randomly matching metabolites...
-<Metabolite deepdom 257.0994883484 526.2546000000> matched the following:
-* <Metabolite ventdom 257.0995153698 527.1457500000>
+<Metabolite tps4 250.7389133000 128.5100000000 (no MS2)> matched the following:
+* <Metabolite tps4 250.7388526000 135.3070613000 (no MS2)>
+* <Metabolite tps6 250.7390209000 131.0052000000 (no MS2)>
 ````
 
 This command is largely provided for debugging purposes.
