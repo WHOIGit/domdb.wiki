@@ -21,7 +21,7 @@ When you start for the first time, the CLI will create a file to hold the databa
 Upon starting, the CLI will give a short message, and then you will be at a prompt that looks like this. This prompt indicates that the CLI is ready for a command.
 
 ````
-(Cmd)
+domdb>
 ````
 
 # Commands
@@ -37,7 +37,7 @@ Add an experiment to the database. Three parameters must be provided:
 For example:
 
 ````
-(Cmd) add tps4 data/Tps4_pos_2014.05.23.csv metadata/Tps4_metadata.csv
+domdb> add tps4 data/Tps4_pos_2014.05.23.csv metadata/Tps4_metadata.csv
 loading experiment tps4 from:
 data file data/Tps4_pos_2014.05.23.csv
 metadata file metadata/Tps4_metadata.csv
@@ -65,7 +65,7 @@ If you interrupt an add operation (e.g., by hitting Ctrl-C) before it completes,
 List all experiments in the database. Shows the number of samples and metabolites in each experiment. For example:
 
 ````
-(Cmd) list
+domdb> list
 +------+---------+-------------+
 | name | samples | metabolites |
 +------+---------+-------------+
@@ -81,7 +81,7 @@ Remove an experiment from the database
 One parameter is required; the short name that you gave the experiment when you added it. After successfully removing the experiment, the command will list the remaining experiments:
 
 ````
-(Cmd) remove tps4
+domdb> remove tps4
 Removing all tps4 data ...
 +------+---------+-------------+
 | name | samples | metabolites |
@@ -99,7 +99,7 @@ Search for all metabolites matching a given m/z and retention time. The three pa
 1. output filename (optional)
 
 ````
-(Cmd) search 974.8119 80 search1.csv
+domdb> search 974.8119 80 search1.csv
 Found 1 matches
 Saving results to search1.csv ...
 ````
@@ -117,7 +117,7 @@ View and change user-configurable parameters. Currently-available parameters are
 With no parameters, `config` shows the current values of all parameters (defaults are shown below):
 
 ````
-(Cmd) config
+domdb> config
 +-------------------+-------+
 | param             | value |
 +-------------------+-------+
@@ -132,7 +132,7 @@ With no parameters, `config` shows the current values of all parameters (default
 With two parameters, `config` allows you to set a parameter to a new value:
 
 ````
-(Cmd) config rt_diff 40
+domdb> config rt_diff 40
 set rt_diff to 40.0
 +----------+-------+
 | param    | value |
@@ -157,7 +157,7 @@ Note that this command may take a very long time to complete (e.g., 15 minutes),
 For example:
 
 ````
-(Cmd) all deepdom dd_matches.csv
+domdb> all deepdom dd_matches.csv
 Searching for matches from deepdom, please wait ...
 Found 697 matches
 Saving results to dd_matches.csv ...
@@ -168,7 +168,7 @@ Saving results to dd_matches.csv ...
 Retrieve and display basic information about a randomly-selected metabolite. For example:
 
 ````
-(Cmd) random
+domdb> random
 <Metabolite ventdom 289.2565842478 1378.0136000000 (no MS2)>
 ````
 
@@ -179,7 +179,7 @@ This command is largely provided for debugging purposes.
 Randomly select metabolites until one of them is a match for another metabolite in the database. For example:
 
 ````
-(Cmd) test
+domdb> test
 Randomly matching metabolites...
 <Metabolite tps4 250.7389133000 128.5100000000 (no MS2)> matched the following:
 * <Metabolite tps4 250.7388526000 135.3070613000 (no MS2)>
