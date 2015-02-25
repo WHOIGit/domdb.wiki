@@ -111,18 +111,22 @@ View and change user-configurable parameters. Currently-available parameters are
 1. ppm_diff - match window for m/z ratio in parts per million
 1. rt_diff - match window for retention time in seconds
 1. with_ms2 - whether to limit results to features with ms2 available
+1. exclude_controls - whether to exclude controls from results
+1. int_over_controls - include in results only when metabolite intensity is this many times greater than its intensity in controls
 
-With no parameters, `config` shows the current values of all parameters:
+With no parameters, `config` shows the current values of all parameters (defaults are shown below):
 
 ````
 (Cmd) config
-+----------+-------+
-| param    | value |
-+----------+-------+
-| with_ms2 | False |
-| ppm_diff | 0.5   |
-| rt_diff  | 30    |
-+----------+-------+
++-------------------+-------+
+| param             | value |
++-------------------+-------+
+| exclude_controls  | True  |
+| with_ms2          | False |
+| int_over_controls | 0     |
+| ppm_diff          | 0.5   |
+| rt_diff           | 30    |
++-------------------+-------+
 ````
 
 With two parameters, `config` allows you to set a parameter to a new value:
