@@ -110,7 +110,48 @@ found files for 3 experiments in ./LCdata/neg
 
 Add all experiment data found in a given directory. The single parameter is the name of the directory.
 
-[FIXME add example]
+````
+domdb> add_dir ./LCdata/neg/
+found files for 3 experiments in ./LCdata/neg/
+loading experiment tps4 from:
+- data file ./LCdata/neg/Tps4_neg_withAddedDetails.2015.02.05.csv
+- metadata file ./LCdata/neg/Tps4_neg_metadata.csv
+loading tps4 metadata from ./LCdata/neg/Tps4_neg_metadata.csv
+36 total samples loaded, 0 ignored
+loading tps4 metabolite data from ./LCdata/neg/Tps4_neg_withAddedDetails.2015.02.05.csv
+loaded 1000 metabolites so far
+loaded 2000 metabolites so far
+loaded 3000 metabolites so far
+...
+loaded 5484 total metabolites
+5484 metabolites in database
+loading experiment rpom3ext from:
+- data file ./LCdata/neg/Rpom3ext_neg_withAddedDetails.2015.02.16.csv
+- metadata file ./LCdata/neg/Rpom3ext_neg_metadata.csv
+loading rpom3ext metadata from ./LCdata/neg/Rpom3ext_neg_metadata.csv
+30 total samples loaded, 15 ignored
+loading rpom3ext metabolite data from ./LCdata/neg/Rpom3ext_neg_withAddedDetails.2015.02.16.csv
+loaded 1000 metabolites so far
+loaded 2000 metabolites so far
+loaded 3000 metabolites so far
+...
+loaded 12000 metabolites so far
+loaded 13000 metabolites so far
+loaded 13543 total metabolites
+19027 metabolites in database
+loading experiment tps6 from:
+- data file ./LCdata/neg/Tps6_neg_withAddedDetails.2015.02.05.csv
+- metadata file ./LCdata/neg/Tps6_neg_metadata.csv
+loading tps6 metadata from ./LCdata/neg/Tps6_neg_metadata.csv
+28 total samples loaded, 0 ignored
+loading tps6 metabolite data from ./LCdata/neg/Tps6_neg_withAddedDetails.2015.02.05.csv
+loaded 1000 metabolites so far
+loaded 2000 metabolites so far
+...
+loaded 6000 metabolites so far
+loaded 6988 total metabolites
+26015 metabolites in database
+````
 
 ## search
 
