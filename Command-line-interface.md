@@ -90,6 +90,28 @@ Removing all tps4 data ...
 +------+---------+-------------+
 ````
 
+## dir
+
+Show all experiment data in a directory. The single parameter is the name of the directory.
+
+````
+domdb> dir ./LCdata/neg
+found files for 3 experiments in ./LCdata/neg
++----------+----------------------------------------------+---------------------------+
+| name     | data                                         | metadata                  |
++----------+----------------------------------------------+---------------------------+
+| tps4     | Tps4_neg_withAddedDetails.2015.02.05.csv     | Tps4_neg_metadata.csv     |
+| rpom3ext | Rpom3ext_neg_withAddedDetails.2015.02.16.csv | Rpom3ext_neg_metadata.csv |
+| tps6     | Tps6_neg_withAddedDetails.2015.02.05.csv     | Tps6_neg_metadata.csv     |
++----------+----------------------------------------------+---------------------------+
+````
+
+## add_dir
+
+Add all experiment data found in a given directory. The single parameter is the name of the directory.
+
+[FIXME add example]
+
 ## search
 
 Search for all metabolites matching a given m/z and retention time. The three parameters are, in order
