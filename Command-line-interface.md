@@ -64,6 +64,31 @@ domdb> list
 +------+---------+-------------+
 ````
 
+## samples
+
+List the samples from an experiment, and their attributes
+
+One parameter is required; the name of the experiment.
+
+For example:
+
+```
+domdb> samples tps4
++-------------------+---------+--------+------------+------+------------+
+| name              | control | ignore | sampleType | time | treatment  |
++-------------------+---------+--------+------------+------+------------+
+| Mtab_FT_012611_07 | 0       | 0      | PPL        | t2   | withTps    |
+| Mtab_FT_012611_08 | 1       | 0      | PPL        | t2   | withoutTps |
+| Mtab_FT_012611_09 | 0       | 0      | PPL        | t2   | withTps    |
+| Mtab_FT_012611_10 | 0       | 0      | mtab       | t2   | withTps    |
+...
+| Mtab_FT_020311_21 | 0       | 0      | PPL        | t6   | withTps    |
+| Mtab_FT_020311_23 | 0       | 0      | mtab       | t6   | withTps    |
+| Mtab_FT_020311_25 | 1       | 0      | mtab       | t6   | withoutTps |
+| Mtab_FT_020311_27 | 0       | 0      | mtab       | t6   | withTps    |
++-------------------+---------+--------+------------+------+------------+
+```
+
 ## remove
 
 Remove an experiment from the database
