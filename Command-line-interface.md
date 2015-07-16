@@ -228,7 +228,16 @@ When setting the `attrs` parameter, you can set multiple attributes. They should
 
 ```
 domdb> set attrs media,time
-[FIXME add example output]
++-------------------+------------+
+| var               | value      |
++-------------------+------------+
+| attrs             | media,time |
+| exclude_controls  | True       |
+| int_over_controls | 10.0       |
+| ppm_diff          | 0.5        |
+| rt_diff           | 30         |
+| with_ms2          | False      |
++-------------------+------------+
 ```
 
 Parameters affect the behavior of any relevant, subsequent command. They are retained when you exit the CLI and will have the same values when you re-enter the CLI. To reset them to default values, use the `reset` command; see below.
