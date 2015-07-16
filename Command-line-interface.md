@@ -178,93 +178,87 @@ Search for all metabolites matching a given m/z and retention time. The three pa
 
 ````
 domdb> search 974.8119 80 search1.csv
-Found 1 matches
-Saving results to search1.csv ...
+domdb>
 ````
 
-## config
+## set
 
 View and change user-configurable parameters. Currently-available parameters are:
 
+1. attrs - sample attributes to use for control exclusion
+1. exclude_controls - whether or not to exclude controls
+1. int_over_controls - include in results only when metabolite intensity is this many times greater than its intensity in controls
 1. ppm_diff - match window for m/z ratio in parts per million
 1. rt_diff - match window for retention time in seconds
 1. with_ms2 - whether to limit results to features with ms2 available
-1. exclude_controls - whether to exclude controls from results
-1. int_over_controls - include in results only when metabolite intensity is this many times greater than its intensity in controls
 
-With no parameters, `config` shows the current values of all parameters (defaults are shown below):
+With no parameters, `set` shows the current values of all parameters (defaults are shown below):
 
 ````
-domdb> config
+domdb> set
 +-------------------+-------+
-| param             | value |
+| var               | value |
 +-------------------+-------+
+| attrs             |       |
 | exclude_controls  | True  |
-| with_ms2          | False |
-| int_over_controls | 0     |
+| int_over_controls | None  |
 | ppm_diff          | 0.5   |
 | rt_diff           | 30    |
+| with_ms2          | False |
 +-------------------+-------+
 ````
 
-With two parameters, `config` allows you to set a parameter to a new value:
+With two parameters, `set` allows you to set a parameter to a new value:
 
 ````
-domdb> config rt_diff 40
-set rt_diff to 40.0
-+----------+-------+
-| param    | value |
-+----------+-------+
-| with_ms2 | False |
-| ppm_diff | 0.5   |
-| rt_diff  | 40.0  |
-+----------+-------+
+domdb> set rt_diff 40
++-------------------+-------+
+| var               | value |
++-------------------+-------+
+| attrs             |       |
+| exclude_controls  | True  |
+| int_over_controls | None  |
+| ppm_diff          | 0.5   |
+| rt_diff           | 40    |
+| with_ms2          | False |
++-------------------+-------+
 ````
 
-Parameters affect the behavior of any relevant, subsequent command. They are not retained in any way when you exit the CLI. Instead, when you first enter the CLI, they take on default values.
+Parameters affect the behavior of any relevant, subsequent command. They are retained when you exit the CLI and will have the same values when you re-enter the CLI. To reset them to default values, use the `reset` command; see below.
 
-## all
+## reset
+
+Reset all query parameters to default values.
+
+```
+domdb> reset
++-------------------+-------+
+| var               | value |
++-------------------+-------+
+| attrs             |       |
+| exclude_controls  | True  |
+| int_over_controls | None  |
+| ppm_diff          | 0.5   |
+| rt_diff           | 30    |
+| with_ms2          | False |
++-------------------+-------+
+```
+
+## match
 
 Search for matches from all metabolites from a given experiment. The two parameters are:
 
 1. the short name of the experiment whose metabolites you want to match against the rest of the database, and
 1. the name of a CSV file to write the output to (the file should not exist--it will be created. if it does exist it will be overwritten)
 
-Note that this command may take a very long time to complete (e.g., 15 minutes), especially if there are many experiments in the database.
+Note that this command may take a very long time to complete, especially if there are many experiments in the database.
 
 For example:
 
 ````
-domdb> all deepdom dd_matches.csv
-Searching for matches from deepdom, please wait ...
-Found 697 matches
-Saving results to dd_matches.csv ...
+domdb> match tps4 t4_matches.csv
+domdb>
 ````
-
-## random
-
-Retrieve and display basic information about a randomly-selected metabolite. For example:
-
-````
-domdb> random
-<Metabolite ventdom 289.2565842478 1378.0136000000 (no MS2)>
-````
-
-This command is largely provided for debugging purposes.
-
-## test
-
-Randomly select metabolites until one of them is a match for another metabolite in the database. For example:
-
-````
-domdb> test
-Randomly matching metabolites...
-<Metabolite tps4 250.7389133000 128.5100000000 (no MS2)> matched the following:
-* <Metabolite tps4 250.7388526000 135.3070613000 (no MS2)>
-* <Metabolite tps6 250.7390209000 131.0052000000 (no MS2)>
-````
-
-This command is largely provided for debugging purposes.
 
 ## exit
 
@@ -273,11 +267,3 @@ Exit the CLI.
 # Usage notes
 
 If you make a mistake typing a command, sometimes the CLI will crash. This will not negatively affect your data.
-
-The CLI may issue this warning. You can safely ignore it.
-
-````
-/usr/lib/python2.7/dist-packages/sqlalchemy/types.py:307: SAWarning: Dialect sqlite+pysqlite does *not*
-support Decimal objects natively, and SQLAlchemy must convert from floating point - rounding errors and other
-issues may occur. Please consider storing Decimal numbers as strings or integers on this platform for lossless storage.
-````
