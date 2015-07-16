@@ -224,6 +224,13 @@ domdb> set rt_diff 40
 +-------------------+-------+
 ````
 
+When setting the `attrs` parameter, you can set multiple attributes. They should be separated by a comma with no spaces, like this:
+
+```
+domdb> set attrs media,time
+[FIXME add example output]
+```
+
 Parameters affect the behavior of any relevant, subsequent command. They are retained when you exit the CLI and will have the same values when you re-enter the CLI. To reset them to default values, use the `reset` command; see below.
 
 ## reset
