@@ -4,11 +4,7 @@ The command-line interface (CLI) provides an interactive means of loading data a
 
 # Quickstart
 
-The CLI requires Python 2.7, which is installed by default in most Linux distributions, such as Ubuntu.
-
-Some supporting software is required. See [[Dependencies]] for details.
-
-Here's how to download and run the command line interface:
+The recommended way to install `domdb` is using Vagrant. See [[Installation]] for details.
 
 ````
 git clone https://github.com/joefutrelle/domdb.git
