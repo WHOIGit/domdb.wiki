@@ -1,3 +1,8 @@
+Follow the instructions for your operating system:
+
+* [[Windows Installation]]
+* [[Ubuntu Installation]]
+* [[MacOS Installation]]
 
 Now run the command line. Specify "neg" or "pos" depending on the ion mode.
 
