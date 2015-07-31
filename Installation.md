@@ -18,7 +18,7 @@ http://www.stickpeople.com/projects/python/win-psycopg/
 
 Now open the Git Powershell. You will be in your `Documents\GitHub` directory.
 
-Run the following command:
+In the Git Powershell, run the following command:
 
 ```
 git clone https://github.com/joefutrelle/domdb.git
