@@ -14,7 +14,7 @@ http://www.stickpeople.com/projects/python/win-psycopg/
 
 (make sure to select Python 2.7, and the correct architecture (32 or 64 bit depending on what version of Windows you are running))
 
-Now open the Git Powershell. You will be in your `Documents\GitHub` directory.
+The GitHib installation will have installed a 'Git Shell' icon on your desktop. Double click that icon to open the Git Powershell. You will be in your `Documents\GitHub` directory.
 
 In the Git Powershell, run the following command:
 
