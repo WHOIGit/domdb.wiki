@@ -24,7 +24,7 @@ git clone https://github.com/joefutrelle/domdb.git
 
 This will create a directory `Documents\GitHub\domdb`.
 
-Use a text editor to edit the file in that directory called db.py to contain the proper database connection parameters (hostname, username, password)
+As described in [[Installation]], use a text editor to edit the file in that directory called db.py to contain the proper database connection parameters (hostname, username, password)
 
 In the Git Powershell, change directories to the `domdb` directory
 
