@@ -22,7 +22,7 @@ To use domdb, you will need to create a database and a login role. You can do th
 
 http://www.pgadmin.org/docs/1.20/connect.html
 
-Now connect to the database by double-clicking on it. Now create a login role. You can choose any name and password you want for this. Click on "Login roles", right-click, select "New login role..." and fill in the new username on the "Properties" tab and the password (twice) on the "Definition" tab.
+Now connect to the database by double-clicking on the connection you just created. Now create a login role. You can choose any name and password you want for this. Click on "Login roles", right-click, select "New login role..." and fill in the new username on the "Properties" tab and the password (twice) on the "Definition" tab.
 
 Now create the database that will hold domdb data. To do this, click on "Databases", right-click, select "New database...". Under "Properties", create a name for your database (e.g., "domdb"), then select your login role as the "owner".
 
