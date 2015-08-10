@@ -8,7 +8,7 @@ You will need to follow [these instructions](http://www.thegeekstuff.com/2014/02
 
 If you are running a firewall on your server, you will need to open TCP port 5432. Consult your firewall software's documentation to learn how to open ports.
 
-Once you install PostgreSQL, it is useful to have a GUI-based tool for managing it. The PostgreSQL project provides one called PgAdmin III, which you can download here:
+Once you install PostgreSQL, it is useful to have a GUI-based tool for managing it. The PostgreSQL project provides one called PgAdmin III. If you installed PostgreSQL on Windows using the EnterpriseDB installer, you will already have this tool. Otherwise you can download it here:
 
 http://www.pgadmin.org/
 
