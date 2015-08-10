@@ -24,7 +24,7 @@ DATABASE_URL='postgresql://{username}:{password}@{domain name}/{database name}'
 For example, if you are running a database called "domdb" on a host called "myserver.whatever.edu" with username "domdbuser" and password "12345", the line in `db.py` should look like this:
 
 ```
-DATABASE_URL=postgresql://domdbuser:12345@myserver.whatever.edu/domdb'
+DATABASE_URL='postgresql://domdbuser:12345@myserver.whatever.edu/domdb'
 ```
 
 # Running
