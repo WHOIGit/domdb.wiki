@@ -4,7 +4,7 @@ The command-line interface (CLI) provides an interactive means of loading data a
 
 # Quickstart
 
-The recommended way to install `domdb` is using Vagrant. See [[Installation]] for details.
+For details on installation, see [[Installation]].
 
 When you start for the first time, the CLI will create the necessary database structures and tables to hold your data. These will be used to hold the contents of the database so that you can run the CLI again and you won't have to re-load your data each time.
 
