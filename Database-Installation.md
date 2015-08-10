@@ -18,7 +18,7 @@ http://www.pgadmin.org/docs/
 
 # Configuring the database
 
-To use domdb, you will need to create a database and a login role. You can do this in PgAdmin III, but you will first need to create a connection to the database. Use the fully-qualified domain name of your host (e.g., `myhost.somewhere.edu` rather than `myhost`). Use the login name `postgres` and the root password you set when you installed PostgreSQL [FIXME this is not right, there's another step required]:
+To use domdb, you will need to create a database and a login role. You can do this in PgAdmin III. Open it, and select the item under "databases" which will have a name starting "PostgreSQL" and ending with "(localhost:5432)". Double-click to connect and enter the root password you set when installing PostgreSQL.
 
 http://www.pgadmin.org/docs/1.20/connect.html
 
@@ -26,4 +26,4 @@ Now connect to the database by double-clicking on the connection you just create
 
 Now create the database that will hold domdb data. To do this, click on "Databases", right-click, select "New database...". Under "Properties", create a name for your database (e.g., "domdb"), then select your login role as the "owner".
 
-Now confirm that you can connect to the database as this login role by creating a new connection (as you did with the first connection) using your login role's name and password. This must work or the CLI will not be able to connect to the database.
+Now confirm that you can connect to the database as this login role by creating a new connection using your hostname, login role's name, and password. In pgAdmin III, select "Servers" and click on the plug icon to create a new connection. Enter the fully-qualified domain name of your host (e.g., `myhost.somewhere.edu` rather than `myhost`), the username you created for your login role, and the password you created for the login role. Once you save this connection, you should be able to double-click it to connect to the database. If that works, the CLI will work when you configure it according to the instructions in [[Command-line interface]].
