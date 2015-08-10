@@ -18,8 +18,12 @@ http://www.pgadmin.org/docs/
 
 # Configuring the database
 
-To use domdb, you will need to create a database and a login role. You can do this in PgAdmin III, but you will first need to create a connection to the database. Use the login name `postgres` and the root password you set when you installed PostgreSQL:
+To use domdb, you will need to create a database and a login role. You can do this in PgAdmin III, but you will first need to create a connection to the database. Use the fully-qualified domain name of your host (e.g., `myhost.somewhere.edu` rather than `myhost`). Use the login name `postgres` and the root password you set when you installed PostgreSQL [FIXME this is not right, there's another step required]:
 
 http://www.pgadmin.org/docs/1.20/connect.html
 
-Now connect to the database by double-clicking on it. Now create a login role. This will be used to connect the domdb CLI to the database, which is explained in 
+Now connect to the database by double-clicking on it. Now create a login role. You can choose any name and password you want for this. Click on "Login roles", right-click, select "New login role..." and fill in the new username on the "Properties" tab and the password (twice) on the "Definition" tab.
+
+Now create the database that will hold domdb data. To do this, click on "Databases", right-click, select "New database...". Under "Properties", create a name for your database (e.g., "domdb"), then select your login role as the "owner".
+
+Now confirm that you can connect to the database as this login role by creating a new connection (as you did with the first connection) using your login role's name and password. This must work or the CLI will not be able to connect to the database.
