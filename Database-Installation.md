@@ -2,9 +2,13 @@ domdb requires PostgreSQL, an open-source database engine. You can download it f
 
 http://www.postgresql.org/download/
 
+Under Windows, it is recommended to use the EnterpriseDB installer, which can be found here:
+
+http://www.enterprisedb.com/products-services-training/pgdownload
+
 When you install PostgreSQL, the installer will ask you to create a root password. Make a note of this password, because you will need it later in the process.
 
-You will need to follow [these instructions](http://www.thegeekstuff.com/2014/02/enable-remote-postgresql-connection/) to allow client computers to connect to your PostgreSQL service. If you are installing PostgreSQL under Windows, [this post](http://www.garretwilson.com/blog/2014/03/09/postgresql-management-windows.xhtml) explains where to find the files you will need to modify, as well as identifying the PostgreSQL Windows Service, which you will need to restart after you make changes to configuration files.
+You will need to follow [these instructions](http://www.thegeekstuff.com/2014/02/enable-remote-postgresql-connection/) to allow client computers to connect to your PostgreSQL service. If you are installing PostgreSQL under Windows, [this post](http://www.garretwilson.com/blog/2014/03/09/postgresql-management-windows.xhtml) explains where to find the files you will need to modify, as well as identifying the PostgreSQL Windows Service, which you will need to restart after you make changes to configuration files. In Windows under the EnterpriseDB installation you will need to modify `pg_hba.conf` but you will not need to modify `postgresql.conf`.
 
 If you are running a firewall on your server, you will need to open TCP port 5432. Consult your firewall software's documentation to learn how to open ports.
 
