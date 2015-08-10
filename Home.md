@@ -4,5 +4,5 @@ Design documents
 
 Software documentation
 
-* [[Installation]]
+* [[Installation]] including [[Database Installation]]
 * [[Command line interface]]
