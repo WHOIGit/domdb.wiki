@@ -4,7 +4,7 @@ http://www.postgresql.org/download/
 
 When you install PostgreSQL, the installer will ask you to create a root password. Make a note of this password, because you will need it later in the process.
 
-You will need to follow [these instructions](http://www.thegeekstuff.com/2014/02/enable-remote-postgresql-connection/) to allow client computers to connect to your PostgreSQL service.
+You will need to follow [these instructions](http://www.thegeekstuff.com/2014/02/enable-remote-postgresql-connection/) to allow client computers to connect to your PostgreSQL service. If you are installing PostgreSQL under Windows, [this post](http://www.garretwilson.com/blog/2014/03/09/postgresql-management-windows.xhtml) explains where to find the files you will need to modify, as well as identifying the PostgreSQL Windows Service, which you will need to restart after you make changes to configuration files.
 
 If you are running a firewall on your server, you will need to open TCP port 5432. Consult your firewall software's documentation to learn how to open ports.
 
