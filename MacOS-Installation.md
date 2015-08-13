@@ -37,4 +37,8 @@ http://git-scm.com/download/mac
 
 Now change into a directory of your choosing, and clone the git repository like this:
 
-... to be continued
+```
+git clone https://github.com/joefutrelle/domdb.git
+```
+
+This will create a directory called `domdb` containing the client application.
