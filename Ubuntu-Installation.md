@@ -25,8 +25,11 @@ sudo apt-get update
 sudo apt-get install -y git python-sqlalchemy python-pandas python-jinja2 python-psycopg2
 ```
 
-In a directory of your choosing, clone the git repository:
+In a directory of your choosing, clone the git repository and change directories:
 
 ```
 git clone https://github.com/joefutrelle/domdb.git
+cd domdb
 ```
+
+Now follow the instructions in [[Installation]] to configure the client to access your database.
