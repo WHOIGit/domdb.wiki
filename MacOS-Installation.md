@@ -41,4 +41,10 @@ Now change into a directory of your choosing, and clone the git repository like 
 git clone https://github.com/joefutrelle/domdb.git
 ```
 
-This will create a directory called `domdb` containing the client application.
+This will create a directory called `domdb` containing the client application. Change to that directory
+
+```
+cd domdb
+```
+
+and follow the configuration instructions in [[Installation]] to configure the application for your database.
