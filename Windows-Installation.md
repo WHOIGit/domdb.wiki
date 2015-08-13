@@ -31,3 +31,5 @@ In the Git Powershell, change directories to the `domdb` directory
 ```
 cd domdb
 ```
+
+Now follow the instructions in [[Installation]] to configure the client to access your database.
