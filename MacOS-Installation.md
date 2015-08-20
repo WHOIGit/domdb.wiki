@@ -10,7 +10,7 @@ http://postgresapp.com/
 
 Recent versions of Mac OS come with Python 2.7. You should be able to follow the instructions below to install the additional Python packages required. If you don't have `easy_install`, or it is not working properly, you can follow the instructions in [this Stack Overflow post](http://stackoverflow.com/questions/6012246/why-is-python-easy-install-not-working-on-my-mac) to solve that problem.
 
-Use `easy_install` to install the Python package called `psycopg2`. If you installed PostgreSQL using Postgres.app, you will need to run the following commands (see [this SO post](http://stackoverflow.com/questions/11618898/pg-config-executable-not-found) for details on why):
+Use `easy_install` to install the Python package called `psycopg2`. If you installed PostgreSQL using Postgres.app (version 9.4), you will need to run the following commands (see [this SO post](http://stackoverflow.com/questions/11618898/pg-config-executable-not-found) for details on why):
 
 ```
 PATH="/Applications/Postgres.app/Contents/Versions/9.4/bin:$PATH"
