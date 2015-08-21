@@ -33,7 +33,7 @@ sudo easy_install sqlalchemy jinja2
 
 ## Get the code
 
-To get the code, you will need `git`. `git` is included with Apple's Xcode command-line tools. If you have not already installed Xcode, you can get it from the Mac App Store. There are other ways to install it as well; see [http://railsapps.github.io/xcode-command-line-tools.html](this page) for details.
+To get the code, you will need `git`. `git` is included with Apple's Xcode command-line tools. If you have not already installed Xcode, you can get it from the Mac App Store. There are other ways to install it as well; see [this page](http://railsapps.github.io/xcode-command-line-tools.html) for details.
 
 Now change into a directory of your choosing, and clone the git repository like this:
 
